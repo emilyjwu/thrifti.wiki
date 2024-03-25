@@ -3,10 +3,10 @@ Welcome to the documentation page for Thrifti. Thrifti connects college students
 
 # Team Members
 
-Emily Wu, Computer Science, Georgia Institute of Technology
-Isha Perry, Computer Science, Georgia Institute of Technology
-Lorenzo Gastaldi, Computer Science, Georgia Institute of Technology
-Adrian Duke, Computer Engineering, Georgia Institute of Technology
+* Emily Wu, Computer Science, Georgia Institute of Technology
+* Isha Perry, Computer Science, Georgia Institute of Technology
+* Lorenzo Gastaldi, Computer Science, Georgia Institute of Technology
+* Adrian Duke, Computer Engineering, Georgia Institute of Technology
 
 # Introduction
 
