@@ -10,6 +10,3 @@ Welcome to the documentation page for Thrifti. Thrifti connects college students
 
 # Introduction
 
-
-# Instructions
-
